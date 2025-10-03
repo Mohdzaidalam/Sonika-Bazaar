@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "123550754276",
+    "project_id": "sonikabazaar-28e06",
+    "storage_bucket": "sonikabazaar-28e06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123550754276:android:641423dfd81124eae953f1",
+        "android_client_info": {
+          "package_name": "com.mysonikastore.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYM0v-MIaSB-dVo2IUPQ4tW81sR7rPHqY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
